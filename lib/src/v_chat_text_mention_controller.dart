@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/widgets.dart';
 
 import 'models.dart';
 
@@ -33,7 +33,7 @@ class VChatTextMentionController extends TextEditingController {
     this.debounce = 500,
     this.appendSpaceOnAdd = true,
     this.mentionStyle = const TextStyle(
-      color: Colors.blue,
+      color: Color(0xFF2196F3),
       fontWeight: FontWeight.w700,
     ),
   }) {

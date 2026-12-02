@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:v_chat_mention_controller/v_chat_mention_controller.dart';
 
@@ -56,6 +56,10 @@ void main() {
             withComposing: false,
           );
           expect(span.toPlainText(), '@Alice ');
+          final mention = span.children!.whereType<TextSpan>().firstWhere(
+            (child) => child.text == '@Alice',
+          );
+          expect(mention.style?.color, const Color(0xFF2196F3));
           return const SizedBox();
         },
       ),

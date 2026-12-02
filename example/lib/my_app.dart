@@ -7,6 +7,6 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(home: MyHomePage(title: 'Flutter Demo Home Page'));
+    return const MaterialApp(home: MyHomePage(title: 'Mention Controller'));
   }
 }

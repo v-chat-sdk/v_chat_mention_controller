@@ -1,6 +1,6 @@
 name: v_chat_mention_controller
 description: A Flutter text editing controller for styled mentions, debounced user search, mention insertion, and structured markup.
-version: 2.0.1
+version: 3.0.0
 homepage: https://github.com/hatemragab/v_chat_sdk
 issue_tracker: https://github.com/v-chat-sdk/v_chat_mention_controller/issues
 repository: https://github.com/v-chat-sdk/v_chat_mention_controller
@@ -11,7 +11,6 @@ environment:
   flutter: '>=3.50.0'
 
 dependencies:
-  material_ui: ^1.11.0
   flutter:
     sdk: flutter
 

@@ -31,6 +31,7 @@ Use one handwritten class/widget per file; a StatefulWidget and its paired State
 
 Use focused tests only when requested or needed to prove a behavior change. Do not run native builds, provision devices, publish, push, or deploy without task authorization. Report exact commands and distinguish analyzer/build evidence from runtime or provider integration evidence. Never expose credentials or commit environment files, generated caches, or build outputs.
 
-## Local package migration dependencies
+## Package release dependencies
 
-The development overrides in `example/pubspec_overrides.yaml` point to migrated sibling packages in the organized workspace. Keep the relative layout when developing this migration. Hosted releases may still expose legacy Material theme types. Before distributing a checkout independently, release compatible dependency versions and update its hosted constraints; do not publish local paths or force incompatible overrides.
+Use hosted dependencies for published packages. The example may depend on its
+own package through a relative path. Keep developer overrides local.

@@ -31,26 +31,16 @@ class MyHomePageState extends State<MyHomePage> {
   @override
   void initState() {
     super.initState();
-    // controller.addMention(Mention(id: "id", name: "name"));
-    controller.onSearch = (str) async {
-      users.clear();
-      if (str != null) {
-        //  print("search by $str");
-        _isSearchCanView = true;
-        if (str.isEmpty) {
-          users.addAll(_fakeUsersDataServer);
+    controller.onSearch = (query) {
+      setState(() {
+        _isSearchCanView = query != null;
+        users.clear();
+        if (query != null) {
+          users.addAll(
+            _fakeUsersDataServer.where((user) => user.startsWith(query)),
+          );
         }
-        //send request
-        for (var element in _fakeUsersDataServer) {
-          if (element.startsWith(str)) {
-            users.add(element);
-          }
-        }
-      } else {
-        //stop request
-        _isSearchCanView = false;
-      }
-      setState(() {});
+      });
     };
   }
 
@@ -139,7 +129,15 @@ class MyHomePageState extends State<MyHomePage> {
                 ),
                 Row(
                   children: [
-                    Expanded(child: TextField(controller: controller)),
+                    Expanded(
+                      child: TextField(
+                        controller: controller,
+                        decoration: const InputDecoration(
+                          labelText: 'Message',
+                          hintText: 'Type @ to mention someone',
+                        ),
+                      ),
+                    ),
                     FloatingActionButton(
                       onPressed: () {
                         setState(() {

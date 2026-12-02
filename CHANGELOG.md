@@ -1,9 +1,8 @@
-## Unreleased — Flutter 3.50 migration
+## 3.0.0 - 2026-12-02
 
-- Require Flutter 3.50 and Dart 3.14 or newer compatible versions.
-- Migrate maintained Material/Cupertino imports to `material_ui`/`cupertino_ui` where used and apply the official Dart fixes.
-- UI-facing theme and widget types now belong to the new design packages. Consumers must migrate together; legacy SDK `ThemeData`/`TextTheme` are distinct types. Treat this as a breaking release before publishing; no release is performed by this migration.
-- Development examples may use `pubspec_overrides.yaml` for migrated sibling packages. Release compatible dependency versions and update hosted constraints before independent distribution.
+- Require Flutter 3.50 and Dart 3.14.
+- Use Flutter's design-neutral widgets API for the controller and its tests. Keep the same default blue mention styling and remove the library's Material dependency.
+- Use `material_ui` 1.12 in the example. The demo labels its message field and shows each matching user once when the query is empty.
 
 ## 2.0.1 - 2026-11-04
 

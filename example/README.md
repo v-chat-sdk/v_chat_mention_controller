@@ -1,16 +1,10 @@
-# example
+# Mention Controller Example
 
-A new Flutter project.
+This demo pairs the local controller with Material UI, a list of sample users, and a message preview that renders saved mention IDs.
 
-## Getting Started
+```sh
+flutter pub get --no-example
+flutter run -d web-server --web-hostname 127.0.0.1 --web-port 8080
+```
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Type `@user` into the **Message** field. Select a user and press **Send**. Tap the rendered mention to see its user ID. The demo searches an in-memory user list.
